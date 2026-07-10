@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400..700;1,400..700&family=Fira+Code:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Lora", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-mono: "Fira Code", ui-monospace, monospace;
+  
+  --color-natural-bg: #f8f7f2;
+  --color-natural-text: #2c2c24;
+  --color-natural-dark: #1a1a14;
+  --color-natural-primary: #5a5a40;
+  --color-natural-secondary: #8a897c;
+  --color-natural-accent: #a35a40;
+  --color-natural-border: #e5e4da;
+  --color-natural-muted: #a3a294;
+  --color-natural-card: #ffffff;
+  --color-natural-light-card: #fdfdfb;
+  --color-natural-row-hover: #faf9f4;
+  --color-natural-sep: #f5f5f0;
+}

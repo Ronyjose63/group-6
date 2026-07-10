@@ -1,0 +1,6 @@
+{
+  "name": "Student Attendance Management System",
+  "description": "A comprehensive digital platform for teachers to mark, view, edit, and manage student attendance, manage student profiles, and analyze attendance reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
